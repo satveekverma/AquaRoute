@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+aquaroute-env/
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets and geospatial files
+data/
+datasets/
+*.tif
+*.tiff
+*.jp2
+*.shp
+*.shx
+*.dbf
+*.prj
+*.gpkg
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Logs
+*.log
+logs/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
