@@ -55,3 +55,7 @@ logs/
 !data/
 data/*
 !data/.gitkeep
+
+# Keep AquaRoute dataset documentation in Git
+!docs/datasets/
+!docs/datasets/*.md
